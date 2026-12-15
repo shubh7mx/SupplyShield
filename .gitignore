@@ -1,0 +1,13 @@
+.next/
+node_modules/
+.data/
+.test-dist/
+.npm-cache/
+.playwright-mcp/
+*-check*.png
+.env
+.env.local
+.vercel/
+coverage/
+*.tsbuildinfo
+next-env.d.ts
