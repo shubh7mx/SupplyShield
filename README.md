@@ -30,6 +30,27 @@ SupplyShield centralizes the entire pre-approval process into one auditable work
 5. Approve, reject, or request additional documents as a procurement manager.
 6. Explore live portfolio risk through dashboards, filters, and the AI Risk Copilot.
 
+## Screenshots
+
+<p align="center">
+  <img src="docs/screenshots/login.jpg" alt="SupplyShield secure login with procurement manager and administrator demo access" width="100%" />
+</p>
+
+<table>
+  <tr>
+    <td width="50%"><strong>Portfolio Command Center</strong><br /><img src="docs/screenshots/dashboard.jpg" alt="Supplier risk dashboard with animated portfolio metrics and risk distribution" /></td>
+    <td width="50%"><strong>Supplier Directory</strong><br /><img src="docs/screenshots/suppliers.jpg" alt="Searchable supplier directory with category, risk, and approval filters" /></td>
+  </tr>
+  <tr>
+    <td width="50%"><strong>Explainable Supplier Risk</strong><br /><img src="docs/screenshots/supplier-risk.jpg" alt="Supplier 360 view with risk explanation, mandatory gates, factors, and evidence signals" /></td>
+    <td width="50%"><strong>Document Verification</strong><br /><img src="docs/screenshots/document-verification.jpg" alt="GST, business licence, and mandatory certification verification workflow" /></td>
+  </tr>
+  <tr>
+    <td width="50%"><strong>AI Risk Copilot</strong><br /><img src="docs/screenshots/copilot.jpg" alt="OpenRouter-powered risk copilot with authenticated tool calling" /></td>
+    <td width="50%"><strong>Administration Console</strong><br /><img src="docs/screenshots/admin-console.jpg" alt="Admin console for risk policy, user roles, and audit logs" /></td>
+  </tr>
+</table>
+
 ## Key Features
 
 | Area | Capabilities |
